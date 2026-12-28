@@ -24,7 +24,7 @@ This project helps categorize disaster-related messages into meaningful response
 The trained Word2Vec and ANN models are integrated into an interactive Streamlit application.
 
 **Live Application:**  
-[Add Streamlit URL after deployment]
+https://ai-powereddisasterresponseclassificationusingword2vec-ann.streamlit.app/
 
 ---
 
