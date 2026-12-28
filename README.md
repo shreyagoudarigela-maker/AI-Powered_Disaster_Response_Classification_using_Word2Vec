@@ -115,7 +115,13 @@ Displays model performance metrics, visualizations, and comparisons between CBOW
 Provides a comparison of the final evaluation results obtained from both Word2Vec architectures.
 
 ![Model Comparison](screenshots/classification_report_cbow.png)
-![Model Comparison](screenshots/classification_report_cbow.png)
+![Model Comparison](screenshots/classification_report_skipgram.png)
+
+## About
+![About](screenshots/about_cbow_skipgram.png)
+![About](screenshots/about_cbow_skipgram2.png)
+![About](screenshots/about_cbow_skipgram3.png)
+
 
 ---
 
@@ -644,7 +650,7 @@ The final application provides an interactive platform for single and bulk disas
 
 # 👩‍💻 Author
 
-**Shreya Goudarigela**
+**ShreyaGoudarigela**
 
 - **GitHub:** https://github.com/shreyagoudarigela-maker/AI-Powered_Disaster_Response_Classification_using_Word2Vec
   
