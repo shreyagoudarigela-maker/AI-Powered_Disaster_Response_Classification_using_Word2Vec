@@ -633,7 +633,8 @@ The final application provides an interactive platform for single and bulk disas
 
 **Shreya Goudarigela**
 
-- **GitHub:** https://github.com/shreyagoudarigela-maker
+- **GitHub:** https://github.com/shreyagoudarigela-maker/AI-Powered_Disaster_Response_Classification_using_Word2Vec
+  
 - **LinkedIn:** https://www.linkedin.com/in/shreya-arigela/
 
 ---
