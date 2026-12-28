@@ -78,31 +78,44 @@ The Streamlit application provides an interactive interface for disaster respons
 
 Displays the project overview, model information, and performance summary.
 
-![Home Page](screenshots/home.png)
+![Home Page](screenshots/cbow_home1.png)
+![Home Page](screenshots/cbow_home2.png)
 
 ### 🔮 Single Prediction
 
 Allows users to enter an individual disaster-related message and generate predictions using CBOW or Skip-gram.
 
-![Single Prediction](screenshots/single_prediction.png)
+![Single Prediction](screenshots/cbow.sigle_pred1.png)
+![Single Prediction](screenshots/cbow_single_pred2.png)
+![Single Prediction](screenshots/skipgram_single_pred1.png)
+![Single Prediction](screenshots/skipgram_single_pred2.png)
 
 ### 📂 Bulk Prediction
 
 Allows users to upload a CSV file containing multiple disaster-related messages and download the prediction results.
 
-![Bulk Prediction](screenshots/bulk_prediction.png)
-
+![Bulk Prediction](screenshots/cbow_bulk_pred1.png)
+![Bulk Prediction](screenshots/cbow_bulk_pred2.png)
+![Bulk Prediction](screenshots/cbow_bulk_pred3.png)
+![Bulk Prediction](screenshots/skipgram_bul_pred1.png)
+![Bulk Prediction](screenshots/skipgram_bulk_pred2.png)
+![Bulk Prediction](screenshots/skipgram_bulk_pred3.png)
 ### 📊 Model Analytics
 
 Displays model performance metrics, visualizations, and comparisons between CBOW and Skip-gram.
 
-![Model Analytics](screenshots/model_analytics.png)
+![Model Analytics](screenshots/model_analysis_cbow_skipgram.png)
+![Model Analytics](screenshots/model_analysis_cbow_skipgram2.png)
+![Model Analytics](screenshots/model_analysis_cbow_skipgram3.png)
+![Model Analytics](screenshots/model_analysis_cbow_skipgram4.png)
+![Model Analytics](screenshots/model_analysis_cbow_skipgram5.png)
 
-### 📈 Model Comparison
+### Model analysis
 
 Provides a comparison of the final evaluation results obtained from both Word2Vec architectures.
 
-![Model Comparison](screenshots/model_comparison.png)
+![Model Comparison](screenshots/classification_report_cbow.png)
+![Model Comparison](screenshots/classification_report_cbow.png)
 
 ---
 
